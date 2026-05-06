@@ -1,70 +1,21 @@
-<!-- ### Hi there 👋 -->
+# 💫 About Me:
+Hi, I’m Aditya Pratap Singh 👋<br>A passionate Full-Stack Developer with 3+ years of experience building scalable, performant web applications.<br><br>🚀 I work across the stack — from crafting responsive frontends to designing efficient backend systems and APIs.<br><br>💻 Tech Stack<br>Languages: JavaScript, TypeScript, Java, Python, C<br>Frontend & Frameworks: React, Next.js, shadcn, GSAP<br>Backend: Node.js, Express.js<br>Databases: MongoDB, MySQL, Supabase, Firebase<br>Cloud & DevOps: Git & GitHub, Vercel, Render<br><br>⚡ I enjoy turning ideas into real-world products, optimizing performance, and exploring modern web technologies.
 
-```javascript
-const aditya = {
-  pronouns: "He" | "Him",
-  code: ["JavaScript", "HTML", "CSS", "Java", "C"],
-  technologies: {
-    webDevelopment: ["Node.js", "Express", "React", "MongoDB"],
-  },
-  projects: {
-    featured: ["Natours_BackendProject", "UAW", "the-wild-oasis"],
-    inProgress: ["gta_vi_landing_page"],
-  },
-  skills: ["Front-end Development", "Back-end Development"],
-  traits: [
-    "Infinite Curiosity",
-    "Diverse Skill Set",
-    "Keen Interest in Web Development",
-  ],
-  currentlyLearning: "Game Development with Unity and C#",
-  funFact: "In programming, the sky's not the limit. The universe is.",
-};
 
-// You can reach me at:
-// email: write.aditya@gmail.com
-// website: adityapratapsingh.com
-// LinkedIn: linkedin.com/in/ad1ty4co1n
-```
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/adi_speaks.lol) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adityapratapsingh07) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Ad1ty4C0des) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adi.ps1995@gmail) 
 
-### Hey there, I'm Aditya! 👋
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Context-API](https://img.shields.io/badge/Context--Api-000000?style=for-the-badge&logo=react) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Esbuild](https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Query](https://img.shields.io/badge/-React%20Query-FF4154?style=for-the-badge&logo=react%20query&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=ad1ty4C0des&theme=github_dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=ad1ty4C0des&theme=github_dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ad1ty4C0des&theme=github_dark&hide_border=false&include_all_commits=false&count_private=true&layout=compact)
 
-I'm a developer living in the world of loops and logic, fuelled by infinite curiosity and a passion for coding. My GitHub journey began in 2024, exploring the depths of programming languages and innovative projects. With a keen eye on web and gaming development, I've woven a tapestry of projects that reflect my skills and interests.
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=ad1ty4C0des&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-#### 🔧 Skills & Technologies
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
-- Front-end Development with languages like HTML, CSS, JavaScript, React
-- Back-end Development utilizing Node.js, Express, and MongoDB
-
-#### 🚀 Projects Showcase
-
-- Check out some of my featured projects:
-  - [Natours_BackendProject](https://github.com/Ad1ty4C0des/Natours_BackendProject)
-  - [UAW](https://github.com/VishnuDixit23/UAW)
-  - [JAVA-Notes](https://github.com/Ad1ty4C0des/JAVA-Notes)
-
-#### 🛠️ Current Focus
-
-I'm currently expanding my horizons in the realm of game development with Unity and C#, crafting immersive gaming experiences and pushing the boundaries of creativity and technology.
-
-#### 📫 Get in Touch
-
-- 📧 Email: write.aditya@gmail.com
-- 💼 LinkedIn: [Aditya Pratap Singh](https://www.linkedin.com/in/adityapratapsingh07/)
-- 🔗 Website: -
-
----
-
-### GitHub Stats
-
-![Github Stats](https://github-readme-stats.vercel.app/api?username=Ad1ty4C0des&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ad1ty4C0des&layout=compact&theme=radical)
-[![trophy](https://github-profile-trophy.vercel.app/?username=Ad1ty4C0des&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Ad1ty4C0des&theme=dark)]
-
----
-
-Let's code beyond the limits together and craft innovative solutions that redefine the future of technology! 🚀🌟
-```
-
-Remember to replace 'Ad1ty4C0des' with your actual username in the badges and GitHub stats links for accurate representation. Feel free to enhance the README further with additional creative elements to showcase your unique style and personality!
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
